@@ -35,7 +35,7 @@ spec:
   scrapeInterval: 30s
   evaluationInterval: 30s
   portName: web
- ```
+```
 
 
 5. Install grafana operator   
@@ -45,6 +45,7 @@ spec:
 
 6. Create a grafana instance   
 <img width="297" height="312" alt="image" src="https://github.com/user-attachments/assets/0482c12e-c20b-4259-834d-10d1c8871f1c" /><br>
+
 ```
 kind: Grafana
 apiVersion: grafana.integreatly.org/v1beta1
@@ -66,6 +67,7 @@ spec:
 ```
 
 7. expose grafana service
+
 ```
 # oc expose service/grafana-a-service
 route/grafana-a-service exposed
@@ -73,6 +75,7 @@ route/grafana-a-service exposed
 NAME                HOST/PORT                                                  PATH   SERVICES            PORT      TERMINATION   WILDCARD
 grafana-a-service   grafana-a-service-grafana.apps.***.**.**.ibm.com          grafana-a-service   grafana                 None
 ```
+
 http://grafana-a-service-grafana.apps.***.**.**.ibm.com      
 <img width="287" height="240" alt="image" src="https://github.com/user-attachments/assets/f5b49dfd-3f23-451e-ba75-66f2e2971332" /><br>
 
